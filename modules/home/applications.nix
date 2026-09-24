@@ -14,6 +14,7 @@
           --set QT_QPA_PLATFORM xcb
       '';
     })
+    qbittorrent
 
     # system
     wl-clipboard # clipboard (wl-copy/wl-paste used by scripts + dms watcher)
