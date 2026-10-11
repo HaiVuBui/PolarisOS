@@ -10,11 +10,11 @@ lib.mkIf config.polaris.features.gaming {
 
   services.udev.packages = [ pkgs.game-devices-udev-rules ];
 
-  programs.steam = {
-    enable = true;
-    gamescopeSession.enable = true;
-    extraCompatPackages = [ pkgs.proton-ge-bin ];
-  };
+  # programs.steam = {
+  #   enable = true;
+  #   gamescopeSession.enable = true;
+  #   extraCompatPackages = [ pkgs.proton-ge-bin ];
+  # };
 
   programs.gamemode = {
     enable = true;
@@ -45,7 +45,7 @@ lib.mkIf config.polaris.features.gaming {
   boot.kernelModules = [ "ntsync" ];
 
   environment.systemPackages = with pkgs; [
-    lutris
+    (lutris.override { steamSupport = false; })
     winetricks
   ];
 
