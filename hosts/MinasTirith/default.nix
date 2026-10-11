@@ -11,7 +11,7 @@
     git.email = "buivuhai1105@gmail.com";
     displayManager = "tui";
     network = "nm";
-    cores = 6;
+    cores = 12;
     nopasswdSudo = true;
     stylixImage = ../../wallpapers/angel-warior.jpg;
     features = {
