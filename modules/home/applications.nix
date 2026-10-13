@@ -67,6 +67,7 @@
     gh
     waypipe
     ookla-speedtest
+    khal
   ];
   # ++ (with pkgs-unstable; [ ]);
 }
