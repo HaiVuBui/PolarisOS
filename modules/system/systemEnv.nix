@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
-  programs.ccache.enable = true;
+  # programs.ccache.enable = true;
   environment.systemPackages = with pkgs; [
     # --core--
     # toolchain

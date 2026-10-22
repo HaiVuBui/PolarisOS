@@ -15,7 +15,10 @@
 
     loader = {
       timeout = 3;
-      systemd-boot.enable = true;
+      systemd-boot = {
+        enable = true;
+        memtest86.enable = true;
+      };
     };
   };
 }
