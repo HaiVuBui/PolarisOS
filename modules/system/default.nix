@@ -34,6 +34,7 @@
     ./xdg.nix
     ./systemEnv.nix
     ./gaming.nix
+    ./input.nix
     ./archive.nix
   ];
 }
