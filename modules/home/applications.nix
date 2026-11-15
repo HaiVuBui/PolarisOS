@@ -4,6 +4,7 @@
     # apps
     obsidian
     vesktop
+    vscode
     teams-for-linux
     (pkgs.symlinkJoin {
       name = "sioyek";

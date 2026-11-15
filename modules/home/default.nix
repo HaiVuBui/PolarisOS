@@ -1,7 +1,7 @@
 { ... }:
 {
   imports = [
-    ./vscode.nix
+    # ./vscode.nix
     ./git.nix
     ./applications.nix
     ./mpd.nix
