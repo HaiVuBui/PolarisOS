@@ -8,10 +8,7 @@
 {
   boot = {
     kernelPackages = pkgs.linuxPackages_latest;
-    initrd = {
-      systemd.enable = true;
-      supportedFilesystems = [ "btrfs" ];
-    };
+    initrd.supportedFilesystems = [ "btrfs" ];
 
     loader = {
       timeout = 3;
