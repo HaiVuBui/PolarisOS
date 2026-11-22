@@ -23,6 +23,9 @@ lib.mkMerge [
       enable = true;
       dns = "systemd-resolved";
     };
+    # NM pulls in ModemManager, which probes USB serial devices (flight
+    # controllers) on plug-in; no cellular modems are used
+    networking.modemmanager.enable = false;
     environment.systemPackages = [ pkgs.networkmanagerapplet ];
 
     # keep nm-connection-editor, drop the tray applet: /etc/xdg wins over the
