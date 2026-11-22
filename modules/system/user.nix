@@ -33,6 +33,7 @@
     description = config.polaris.git.username;
     extraGroups = [
       "adbusers"
+      "dialout" # serial access (flight controllers, QGroundControl)
       "docker" # access to docker as non-root
       "gamemode" # allow GameMode priority optimizations
       "input" # DMS Caps Lock OSD support
