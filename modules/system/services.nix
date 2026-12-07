@@ -1,5 +1,9 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 {
+  # Cloudflare WARP tray icon: register the package's own user unit, then enable it
+  systemd.packages = [ config.services.cloudflare-warp.package ];
+  systemd.user.services.warp-taskbar.wantedBy = [ "graphical-session.target" ];
+
   # Services to start
   services = {
     libinput.enable = true; # Input Handling
